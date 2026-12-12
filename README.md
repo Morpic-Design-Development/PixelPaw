@@ -1,3 +1,3 @@
 # PixelPaw
 
-![PixelPaw Animated Banner](./PixelPaw_Animated_Banner.gif)
+![PixelPaw Animated Banner](./PixelPaw_Banne.gif)
